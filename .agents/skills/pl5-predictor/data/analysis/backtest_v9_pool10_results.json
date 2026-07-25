@@ -1,0 +1,42 @@
+{
+  "pool": 10,
+  "periods": 100,
+  "first4_hit_periods": [
+    "26132",
+    "26137",
+    "26144",
+    "26149",
+    "26163",
+    "26183"
+  ],
+  "first4_hit": 6,
+  "first4_rate": 6.0,
+  "per_pos_hits": [
+    41,
+    43,
+    47,
+    37,
+    44
+  ],
+  "hit_dist": {
+    "0": 10,
+    "1": 15,
+    "2": 38,
+    "3": 29,
+    "4": 6,
+    "5": 2
+  },
+  "miss_reasons": {
+    "in_pool_low_freq": 288
+  },
+  "avg_survival": 98.75,
+  "fallbacks": 0,
+  "per_pos_rates": [
+    41.0,
+    43.0,
+    47.0,
+    37.0,
+    44.0
+  ],
+  "avg_hits": 2.12
+}
