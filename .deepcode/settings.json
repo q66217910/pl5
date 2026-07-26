@@ -1,7 +1,8 @@
 {
   "permissions": {
     "allow": [
-      "write-in-cwd"
+      "write-in-cwd",
+      "delete-in-cwd"
     ],
     "deny": [],
     "ask": [],
